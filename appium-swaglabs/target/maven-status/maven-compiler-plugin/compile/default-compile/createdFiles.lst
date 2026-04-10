@@ -1,0 +1,8 @@
+com\juaracoding\App.class
+com\juaracoding\drivers\strategies\IOSManager.class
+com\juaracoding\pages\LoginPage.class
+com\juaracoding\drivers\DriverSingleton.class
+com\juaracoding\drivers\strategies\DriverStrategyImplementer.class
+com\juaracoding\drivers\strategies\AndroidManager.class
+com\juaracoding\drivers\strategies\DriverStrategy.class
+com\juaracoding\pages\ProductPage.class
